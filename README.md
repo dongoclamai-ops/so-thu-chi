@@ -1,12 +1,8 @@
-# SỔ THU CHI 365 V2.0
+# SỔ THU CHI 365 V10.0
+Bản nâng cấp từ V2.0. Sao lưu JSON trước khi nâng cấp. Giữ nguyên URL GitHub và khóa lưu trữ cũ.
 ## GitHub Pages
-Sao lưu JSON từ V1.0. Giải nén, tải các tệp gốc lên cùng repository, giữ nguyên URL để bảo toàn localStorage. Bật Pages main / root. Mở Safari, thêm vào màn hình chính. Nếu còn bản cũ, đóng và mở lại sau khi service worker cập nhật.
-## Google Sheets riêng tư
-1. Tạo bảng tính Google Sheets riêng tư, không chia sẻ công khai. Mở Tiện ích mở rộng > Apps Script.
-2. Dán google-apps-script/Code.gs vào Code.gs. Tạo tệp HTML tên Index, dán toàn bộ Index.html. Lưu.
-3. Chọn hàm setup, chạy và cấp quyền bảng tính. Không sửa tab STC365_SYNC.
-4. Triển khai > Tùy chọn triển khai mới > Ứng dụng web. Thực thi với tư cách tôi; Ai có quyền truy cập: CHỈ MÌNH TÔI. Nếu không có tùy chọn này, không triển khai. Không chọn bất kỳ ai. Sao chép URL /exec.
-5. Trên GitHub app, Cài đặt > Google Sheets, nhập URL và mở bản đồng bộ. Đăng nhập đúng tài khoản Google trên Safari. Đọc từ Sheets trước; nếu trống, nhập JSON đã sao lưu rồi gửi lên Sheets. Trên thiết bị khác mở cùng URL và đọc từ Sheets.
-6. Mỗi lần sửa, gửi thủ công. Trước khi chỉnh trên thiết bị khác, đọc bản mới. Nếu xung đột, sao lưu JSON cả hai bản và đối chiếu thủ công; không tự gộp.
+Tải các tệp gốc lên repository hiện tại, bật Pages main/root. Safari > Chia sẻ > Thêm vào màn hình chính.
+## Google Sheets
+Mở Apps Script từ bảng tính cũ. Thay toàn bộ nội dung Mã.gs bằng google-apps-script/Code.gs. Bản này nhúng HTML trực tiếp, không cần tạo Index.html. Lưu, chạy setup nếu chưa thiết lập. Không xóa STC365_SYNC. Triển khai > Quản lý triển khai > bút chì > phiên bản mới > chỉ mình tôi. Mở URL /exec. Đọc Sheets trước khi gửi, sao lưu JSON trước khi thay thế. Không công khai Web App. Đồng bộ thủ công, lưu JSON có kiểm tra phiên bản.
 ## Giới hạn
-Bản Apps Script là trang riêng, không có service worker/PWA offline được bảo đảm. Bản GitHub vẫn hoạt động offline sau khi cache thành công. Dữ liệu đồng bộ là JSON chia đoạn trong tab riêng, chưa có mỗi giao dịch một dòng. Không mã hóa riêng, không kết nối ngân hàng/Gmail. Không đưa JSON sao lưu lên GitHub. Không chia sẻ URL cùng quyền truy cập bảng tính. Không dùng tài khoản Google của người khác.
+Chưa tự đọc Gmail, chưa tự động phân loại, chưa có sổ số dư từng tài khoản, chưa có nhắc việc tự động hay mã hóa dữ liệu. Tài sản và mục tiêu nhập thủ công. Không kiểm thử trên iPhone hoặc Apps Script thật. Không đưa dữ liệu tài chính lên GitHub.
